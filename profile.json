@@ -1,0 +1,11 @@
+{
+  "user": "quirin",
+  "host": "tum",
+  "entries": [
+    ["study",    "B.Sc. Bioinformatics · TU Munich"],
+    ["focus",    "Computational Biology · ML · Systems"],
+    ["systems",  "NixOS Flake Fleet · Sway · Neovim"],
+    ["stack",    "Python · Bash · Nix · Java · Lua"],
+    ["location", "Munich, DE"]
+  ]
+}
