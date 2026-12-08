@@ -1,57 +1,43 @@
-<svg viewBox="0 0 680 232" width="680" height="232" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quirin@tum fastfetch">
-  <defs>
-    <clipPath id="head-clip-dark">
-      <path d="M -22,-30 Q -24,-30 -24,-33 C -24,-62 -15,-76 0,-76 C 15,-76 24,-62 24,-33 Q 24,-30 22,-30 Z" />
-    </clipPath>
-  </defs>
+<svg viewBox="0 0 680 248" width="680" height="248" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quirin@tum fastfetch">
   <style>
-    .f { font-family: ui-monospace, "JetBrains Mono", "Fira Code", SFMono-Regular, Menlo, Consolas, monospace; }
+    .f { font-family: ui-monospace, "JetBrains Mono", "Fira Code", SFMono-Regular, Menlo, Consolas, monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+    .a { white-space: pre; }
   </style>
-  <rect x="0.5" y="0.5" width="679" height="231" rx="8" fill="#161b22" stroke="#30363d" />
-  <g transform="translate(104, 120)" stroke="#11111b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-15" y="42" width="10" height="16" fill="#585b70" />
-    <rect x="5" y="42" width="10" height="16" fill="#585b70" />
-    <line x1="-15" y1="49" x2="-5" y2="49" stroke-width="1.8" />
-    <line x1="5" y1="49" x2="15" y2="49" stroke-width="1.8" />
-    <path d="M -19,67 C -19,59 -15,56 -10,56 C -5,56 -2,59 -2,67 Z" fill="#a87061" />
-    <path d="M 2,67 C 2,59 5,56 10,56 C 15,56 19,59 19,67 Z" fill="#a87061" />
-    <path d="M -29,-8 C -41,-8 -48,1 -48,14" fill="none" stroke="#11111b" stroke-width="12" stroke-linecap="butt" />
-    <path d="M -29,-8 C -41,-8 -48,1 -48,14" fill="none" stroke="#585b70" stroke-width="7.4" stroke-linecap="butt" />
-    <path d="M -39.5,-8.3 L -34.7,-0.9 M -48.6,0.1 L -40.8,4.3 M -51.9,8.0 L -43.1,9.4" fill="none" stroke="#11111b" stroke-width="1.8" />
-    <path d="M 29,-8 C 41,-8 48,1 48,14" fill="none" stroke="#11111b" stroke-width="12" stroke-linecap="butt" />
-    <path d="M 29,-8 C 41,-8 48,1 48,14" fill="none" stroke="#585b70" stroke-width="7.4" stroke-linecap="butt" />
-    <path d="M 39.5,-8.3 L 34.7,-0.9 M 48.6,0.1 L 40.8,4.3 M 51.9,8.0 L 43.1,9.4" fill="none" stroke="#11111b" stroke-width="1.8" />
-    <path d="M -58,29 L -58,21 C -58,14 -53,11 -48,11 C -43,11 -38,14 -38,21 L -38,29 L -44,29 L -44,23 C -44,20 -46,19 -48,19 C -50,19 -52,20 -52,23 L -52,29 Z" fill="#a87061" />
-    <path d="M 58,29 L 58,21 C 58,14 53,11 48,11 C 43,11 38,14 38,21 L 38,29 L 44,29 L 44,23 C 44,20 46,19 48,19 C 50,19 52,20 52,23 L 52,29 Z" fill="#a87061" />
-    <rect x="-10" y="-30" width="20" height="10" fill="#585b70" />
-    <line x1="-10" y1="-25" x2="10" y2="-25" stroke-width="1.6" />
-    <path d="M 23,-21 C 25,-32 30,-39 38,-43" fill="none" stroke="#a6e3a1" stroke-width="2.4" />
-    <path d="M 38,-43 C 31,-45 27,-51 30,-57 C 37,-55 41,-49 38,-43 Z" fill="#a6e3a1" stroke="#11111b" stroke-width="1.8" />
-    <path d="M 38,-43 C 44,-49 52,-48 55,-42 C 50,-36 42,-37 38,-43 Z" fill="#a6e3a1" stroke="#11111b" stroke-width="1.8" />
-    <path d="M -28,-21 L 28,-21 C 31,-21 31,4 28,22 C 24,38 14,45 0,45 C -14,45 -24,38 -28,22 C -31,4 -31,-21 -28,-21 Z" fill="#a87061" />
-    <path d="M -6,-8 L 6,-8 Q 8,-8 7,-6 L 1.2,3.5 Q 0,5.5 -1.2,3.5 L -7,-6 Q -8,-8 -6,-8 Z" fill="#f38ba8" stroke-width="2" />
-    <path d="M -22,-30 Q -24,-30 -24,-33 C -24,-62 -15,-76 0,-76 C 15,-76 24,-62 24,-33 Q 24,-30 22,-30 Z" fill="#d9b28a" stroke="none" />
-    <polygon points="-30,-82 30,-82 30,-64.2 -30,-44.8" fill="#a87061" stroke="none" clip-path="url(#head-clip-dark)" />
-    <path d="M -23.2,-47 L 20,-61" fill="none" stroke="#11111b" stroke-width="2.2" />
-    <path d="M -22,-30 Q -24,-30 -24,-33 C -24,-62 -15,-76 0,-76 C 15,-76 24,-62 24,-33 Q 24,-30 22,-30 Z" fill="none" />
-    <circle cx="-11" cy="-41" r="2.1" fill="#11111b" stroke="none" />
-    <circle cx="11" cy="-41" r="2.1" fill="#11111b" stroke="none" />
+  <rect x="0.5" y="0.5" width="679" height="247" rx="8" fill="#161b22" stroke="#30363d" />
+  <g class="f a" font-size="11" xml:space="preserve" fill="#c98878">
+    <text x="14" y="34">           .dMMMb.            </text>
+    <text x="14" y="46">         .dMMMMMMMb.  <tspan fill="#a6e3a1">_   __</tspan>  </text>
+    <text x="14" y="58">         dMMMMMMMP<tspan fill="#e5c095">8b</tspan> <tspan fill="#a6e3a1">( \ / _)</tspan> </text>
+    <text x="14" y="70">         MMMMP<tspan fill="#e5c095">888888</tspan>  <tspan fill="#a6e3a1">`\|/'</tspan>   </text>
+    <text x="14" y="82">         <tspan fill="#e5c095">88 88888 88</tspan>   <tspan fill="#a6e3a1">/</tspan>      </text>
+    <text x="14" y="94">         <tspan fill="#e5c095">'88</tspan><tspan fill="#7f849c">=====</tspan><tspan fill="#e5c095">88'</tspan>  <tspan fill="#a6e3a1">/</tspan>       </text>
+    <text x="14" y="106">       .dMMM<tspan fill="#7f849c">=====</tspan>MMMb.        </text>
+    <text x="14" y="118">   <tspan fill="#7f849c">.===</tspan>MMMMM <tspan fill="#f38ba8">VVV</tspan> MMMMM<tspan fill="#7f849c">===.</tspan>    </text>
+    <text x="14" y="130">  <tspan fill="#7f849c">===</tspan>  MMMMMM <tspan fill="#f38ba8">V</tspan> MMMMMM  <tspan fill="#7f849c">===</tspan>   </text>
+    <text x="14" y="142"> <tspan fill="#7f849c">===</tspan>   MMMMMMMMMMMMMMM   <tspan fill="#7f849c">===</tspan>  </text>
+    <text x="14" y="154"> dMMMb MMMMMMMMMMMMMMM dMMMb  </text>
+    <text x="14" y="166"> MM MM  MMMMMMMMMMMMM  MM MM  </text>
+    <text x="14" y="178"> '' ''   'MMMMMMMMM'   '' ''  </text>
+    <text x="14" y="190">           'MMMMM'            </text>
+    <text x="14" y="202">          <tspan fill="#7f849c">===</tspan>   <tspan fill="#7f849c">===</tspan>           </text>
+    <text x="14" y="214">          <tspan fill="#7f849c">===</tspan>   <tspan fill="#7f849c">===</tspan>           </text>
+    <text x="14" y="226">         dMMMb dMMMb          </text>
   </g>
-  <line x1="208" y1="26" x2="208" y2="206" stroke="#262c36" stroke-width="1" />
+  <line x1="224" y1="26" x2="224" y2="222" stroke="#262c36" stroke-width="1" />
   <g class="f" font-size="14">
-    <text x="232" y="42" font-weight="700" fill="#a6e3a1">quirin<tspan fill="#6e7681" font-weight="400">@</tspan><tspan fill="#89b4fa">tum</tspan></text>
-    <text x="232" y="58" fill="#30363d" font-size="12">────────────────────────────</text>
-    <text x="232" y="82" fill="#89b4fa" font-weight="600">study</text>
-    <text x="322" y="82" fill="#e6edf3">B.Sc. Bioinformatics · TU Munich</text>
-    <text x="232" y="104" fill="#89b4fa" font-weight="600">focus</text>
-    <text x="322" y="104" fill="#e6edf3">Computational Biology · ML · Systems</text>
-    <text x="232" y="126" fill="#89b4fa" font-weight="600">systems</text>
-    <text x="322" y="126" fill="#e6edf3">NixOS Flake Fleet · Sway · Neovim</text>
-    <text x="232" y="148" fill="#89b4fa" font-weight="600">stack</text>
-    <text x="322" y="148" fill="#e6edf3">Python · Bash · Nix · Java · Lua</text>
-    <text x="232" y="170" fill="#89b4fa" font-weight="600">location</text>
-    <text x="322" y="170" fill="#e6edf3">Munich, DE</text>
-    <g transform="translate(232, 192)">
+    <text x="248" y="50" font-weight="700" fill="#a6e3a1">quirin<tspan fill="#6e7681" font-weight="400">@</tspan><tspan fill="#89b4fa">tum</tspan></text>
+    <text x="248" y="66" fill="#30363d" font-size="12">────────────────────────────</text>
+    <text x="248" y="90" fill="#89b4fa" font-weight="600">study</text>
+    <text x="338" y="90" fill="#e6edf3">B.Sc. Bioinformatics · TU Munich</text>
+    <text x="248" y="112" fill="#89b4fa" font-weight="600">focus</text>
+    <text x="338" y="112" fill="#e6edf3">Computational Biology · ML · Systems</text>
+    <text x="248" y="134" fill="#89b4fa" font-weight="600">systems</text>
+    <text x="338" y="134" fill="#e6edf3">NixOS Flake Fleet · Sway · Neovim</text>
+    <text x="248" y="156" fill="#89b4fa" font-weight="600">stack</text>
+    <text x="338" y="156" fill="#e6edf3">Python · Bash · Nix · Java · Lua</text>
+    <text x="248" y="178" fill="#89b4fa" font-weight="600">location</text>
+    <text x="338" y="178" fill="#e6edf3">Munich, DE</text>
+    <g transform="translate(248, 200)">
       <rect x="0" y="0" width="22" height="10" rx="2" fill="#45475a" />
       <rect x="26" y="0" width="22" height="10" rx="2" fill="#f38ba8" />
       <rect x="52" y="0" width="22" height="10" rx="2" fill="#a6e3a1" />
