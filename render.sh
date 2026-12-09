@@ -23,10 +23,9 @@ VAL_X=$(( KEY_X + (MAX_KEY + 3) * 9 ))
 WIDTH=$(( VAL_X + MAX_VAL * 9 + PAD_X + 24 ))
 (( WIDTH < 580 )) && WIDTH=580
 
-PROMPT_Y=34
-HEADER_Y=60
-RULE_Y=74
-FIRST_ROW_Y=99
+HEADER_Y=38
+RULE_Y=52
+FIRST_ROW_Y=77
 ROW_STEP=24
 LAST_ROW_Y=$(( FIRST_ROW_Y + (ROW_COUNT - 1) * ROW_STEP ))
 SWATCH_Y=$(( LAST_ROW_Y + 22 ))
@@ -59,7 +58,6 @@ render_svg() {
   </style>
   <rect x="0.5" y="0.5" width="$((WIDTH - 1))" height="$((HEIGHT - 1))" rx="8" fill="$bg" stroke="$border" />
   <g class="f">
-    <text x="$KEY_X" y="$PROMPT_Y" font-size="12" fill="$muted"><tspan fill="$accent1" font-weight="600">$</tspan> fastfetch</text>
     <text x="$KEY_X" y="$HEADER_Y" font-size="15" font-weight="700" fill="$accent1">${USER_TXT}<tspan fill="$muted" font-weight="400">@</tspan><tspan fill="$accent2">${HOST_TXT}</tspan></text>
     <line x1="$PAD_X" y1="$RULE_Y" x2="$((WIDTH - PAD_X))" y2="$RULE_Y" stroke="$rule" stroke-width="1" />
 EOF
