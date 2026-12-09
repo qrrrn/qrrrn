@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fastfetch-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/fastfetch-light.svg" />
-  <img alt="quirin@tum fastfetch" src="./assets/fastfetch-dark.svg" width="100%" />
+  <img alt="quirin@tum fastfetch" src="./assets/fastfetch-dark.svg" />
 </picture>
 
 Bioinformatics student at TU Munich interested in computational biology, machine learning, and reproducible Linux systems.
