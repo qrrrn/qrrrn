@@ -1,22 +1,20 @@
-<svg viewBox="0 0 580 231" width="580" height="231" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quirin@tum fastfetch">
+<svg viewBox="0 0 584 207" width="584" height="207" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quirin@tum&amp;lmu fastfetch">
   <style>
     .f { font-family: ui-monospace, "JetBrains Mono", "Fira Code", SFMono-Regular, Menlo, Consolas, monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
   </style>
-  <rect x="0.5" y="0.5" width="579" height="230" rx="8" fill="#161b22" stroke="#30363d" />
+  <rect x="0.5" y="0.5" width="583" height="206" rx="8" fill="#161b22" stroke="#30363d" />
   <g class="f">
-    <text x="28" y="38" font-size="15" font-weight="700" fill="#a6e3a1">quirin<tspan fill="#6e7681" font-weight="400">@</tspan><tspan fill="#89b4fa">tum</tspan></text>
-    <line x1="28" y1="52" x2="552" y2="52" stroke="#262c36" stroke-width="1" />
+    <text x="28" y="38" font-size="15" font-weight="700" fill="#a6e3a1">quirin<tspan fill="#6e7681" font-weight="400">@</tspan><tspan fill="#89b4fa">tum&amp;lmu</tspan></text>
+    <line x1="28" y1="52" x2="556" y2="52" stroke="#262c36" stroke-width="1" />
     <text x="28" y="77" font-size="14.5" fill="#89b4fa" font-weight="600">study</text>
-    <text x="127" y="77" font-size="14.5" fill="#e6edf3">B.Sc. Bioinformatics · TU Munich</text>
+    <text x="127" y="77" font-size="14.5" fill="#e6edf3">B.Sc. Bioinformatics · TU Munich &amp; LMU Munich</text>
     <text x="28" y="101" font-size="14.5" fill="#89b4fa" font-weight="600">focus</text>
-    <text x="127" y="101" font-size="14.5" fill="#e6edf3">Computational Biology · ML · Systems</text>
-    <text x="28" y="125" font-size="14.5" fill="#89b4fa" font-weight="600">systems</text>
-    <text x="127" y="125" font-size="14.5" fill="#e6edf3">NixOS Flake Fleet · Sway · Neovim</text>
-    <text x="28" y="149" font-size="14.5" fill="#89b4fa" font-weight="600">stack</text>
-    <text x="127" y="149" font-size="14.5" fill="#e6edf3">Python · Bash · Nix · Java · Lua</text>
-    <text x="28" y="173" font-size="14.5" fill="#89b4fa" font-weight="600">location</text>
-    <text x="127" y="173" font-size="14.5" fill="#e6edf3">Munich, DE</text>
-    <g transform="translate(28, 195)">
+    <text x="127" y="101" font-size="14.5" fill="#e6edf3">Computational Biology · ML · Proteomics</text>
+    <text x="28" y="125" font-size="14.5" fill="#89b4fa" font-weight="600">stack</text>
+    <text x="127" y="125" font-size="14.5" fill="#e6edf3">Bash · Python · Java · Nix · SQL</text>
+    <text x="28" y="149" font-size="14.5" fill="#89b4fa" font-weight="600">location</text>
+    <text x="127" y="149" font-size="14.5" fill="#e6edf3">Munich, DE</text>
+    <g transform="translate(28, 171)">
       <rect x="0" y="0" width="24" height="10" rx="2.5" fill="#45475a" />
       <rect x="29" y="0" width="24" height="10" rx="2.5" fill="#f38ba8" />
       <rect x="58" y="0" width="24" height="10" rx="2.5" fill="#a6e3a1" />
