@@ -22,5 +22,5 @@ Add public repositories here as you publish them:
 
 ### `#contact`
 
-- [✉·TUM](mailto:quirin.horak@tum.de)
-- [✉·LMU](mailto:quirin.horak@campus.lmu.de)
+- [✉ TUM](mailto:quirin.horak@tum.de)
+- [✉ LMU](mailto:quirin.horak@campus.lmu.de)
