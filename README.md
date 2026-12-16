@@ -9,8 +9,8 @@ Bioinformatics student at TU Munich interested in computational biology, machine
 ### `#focus`
 
 - **Computational Biology & ML** - data-driven bioinformatics
-- **Proteomics** - Fragment Ion Intensity Prediction
-- **Automation, Tooling, Infrastructure** - CLI utilities, shell scripting, declarative nixOS
+- **Proteomics** - Fragment Ion Intensity Prediction for Tandem Mass Spectrometry
+- **Automation, Tooling, Infrastructure** - CLI utilities, shell scripting, declarative NixOS
 
 <!--
 ### `#projects`
