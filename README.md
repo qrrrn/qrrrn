@@ -4,7 +4,7 @@
   <img alt="quirin@tum fastfetch" src="./assets/fastfetch-dark.svg" />
 </picture>
 
-Bioinformatics student at TU Munich interested in computational biology, machine learning, and reproducible Linux Infrastructure.
+Bioinformatics student at TU & LMU Munich interested in computational biology, machine learning, and Linux systems.
 
 ### `#focus`
 
@@ -22,5 +22,5 @@ Add public repositories here as you publish them:
 
 ### `#contact`
 
-- [✉ TUM](mailto:quirin.horak@tum.de)
-- [✉ LMU](mailto:quirin.horak@campus.lmu.de)
+[✉ TUM](mailto:quirin.horak@tum.de)\
+[✉ LMU](mailto:quirin.horak@campus.lmu.de)
