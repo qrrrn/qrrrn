@@ -20,7 +20,7 @@ Add public repositories here as you publish them:
 - [**repo-name**](https://github.com/qrrrn/repo-name) — One-line description. `Python`
 -->
 
-### `#links`
+### `#contact me`
 
-- [✉](mailto:quirin.horak@tum.de) · e-mail TUM
-- [✉](mailto:quirin.horak@campus.lmu.de) · e-mail LMU
+- [✉·TUM](mailto:quirin.horak@tum.de)
+- [✉·LMU](mailto:quirin.horak@campus.lmu.de)
