@@ -14,7 +14,7 @@ Bioinformatics student at TU & LMU Munich interested in computational biology, m
 
 ### `#projects`
 
-- [**seqlens-vscode**](https://github.com/qrrrn/seqlens-vscode): view FASTQ, VCF, FASTA, BED, GFF and SAM files with QC charts in VS Code. `TypeScript`
+- [**seqlens-vscode**](https://github.com/qrrrn/seqlens-vscode) - view FASTQ, VCF, FASTA, BED, GFF and SAM files with QC charts in VS Code. `TypeScript`
 
 ### `#contact`
 
