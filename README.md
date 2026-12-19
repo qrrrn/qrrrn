@@ -15,8 +15,6 @@ Bioinformatics student at TU & LMU Munich interested in computational biology, m
 ### `#projects`
 
 - [**seqlens-vscode**](https://github.com/qrrrn/seqlens-vscode) — VS Code extension: open FASTQ, VCF, FASTA, BED, GFF and SAM files (also `.gz`) with QC charts and filterable tables, 100% local. `TypeScript`
-- [**eu-tenders-mcp**](https://github.com/qrrrn/eu-tenders-mcp) — Search EU public procurement notices (TED) as an MCP server for AI agents. `JavaScript`
-- [**eu-kyb-registry-mcp**](https://github.com/qrrrn/eu-kyb-registry-mcp) — EU company registry, VAT and LEI lookups from official APIs, no personal data. `JavaScript`
 
 ### `#contact`
 
